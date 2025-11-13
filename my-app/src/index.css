@@ -1,0 +1,49 @@
+/* ------------------------------------------------------------------ */
+/* Global Styles for GCP-like Interface (to complement Tailwind) */
+/* ------------------------------------------------------------------ */
+
+:root {
+    /* Colores primarios para simular la paleta GCP */
+    --gcp-blue-600: #1a73e8; 
+    --gcp-blue-50: #e8f0fe;  
+    --gcp-gray-100: #f4f6f8; /* Fondo principal de la consola */
+    --gcp-text-dark: #202124;
+    --gcp-text-medium: #5f6368;
+    --gcp-font-sans: 'Roboto', 'Arial', sans-serif; /* Fuente recomendada por GCP */
+}
+
+/* Aplica la fuente base y fondo */
+body {
+    font-family: var(--gcp-font-sans);
+    color: var(--gcp-text-dark);
+    background-color: var(--gcp-gray-100);
+}
+
+/* Estilo para los títulos principales (H2/H3) */
+.text-3xl.font-light.text-gray-800 {
+    font-weight: 300; /* Asegura ligereza */
+    color: var(--gcp-text-dark);
+}
+
+/* ------------------------------------------------------------------ */
+/* CLASES DE UTILIDAD PARA COMPONENTES (Mejorando la interacción) */
+/* ------------------------------------------------------------------ */
+
+/* Custom focus ring para inputs (Mejora la visibilidad del foco) */
+.input-focus-gcp:focus {
+    box-shadow: 0 0 0 1px var(--gcp-blue-600) !important;
+    border-color: var(--gcp-blue-600) !important;
+}
+
+/* Estilo para los botones primarios (AZUL) */
+.bg-blue-600 {
+    background-color: var(--gcp-blue-600) !important;
+}
+.bg-blue-600:hover {
+    background-color: #1565c0 !important; /* Un tono más oscuro de azul GCP */
+}
+
+/* Estilo para las filas seleccionadas */
+.bg-blue-100 {
+    background-color: var(--gcp-blue-50) !important;
+}
